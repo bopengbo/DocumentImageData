@@ -1,2 +1,2 @@
 # DocumentImageData
-A dataset of  distored document images used in a study of geometric rectifiction of document images.
+A dataset of  distorted document images used in a study of geometric rectification of document images.
